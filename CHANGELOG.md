@@ -3,6 +3,12 @@
 All notable changes to the Busymate AI desktop app are documented here. Versions follow
 `<version> (build <build>)` as shown in the app's About panel.
 
+## 1.1.10 (build 29) — 2026-12-24
+
+- Adding a card works in the Mac app: the card form now loads inside the app, and your bank's confirmation opens there too.
+
+**Download:** [`v1.1.10-build29`](https://github.com/serebano/busymate-ai-desktop/releases/tag/v1.1.10-build29)
+
 ## 1.1.8 (build 27) — 2026-11-26
 
 - The red, yellow and green window buttons now stay lined up with the top bar beside the sidebar, however long the app has been open.
