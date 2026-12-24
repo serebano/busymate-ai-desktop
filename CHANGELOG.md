@@ -3,6 +3,12 @@
 All notable changes to the Busymate AI desktop app are documented here. Versions follow
 `<version> (build <build>)` as shown in the app's About panel.
 
+## 1.1.12 (build 31) — 2026-12-24
+
+- Links that open in a new tab work again in the Mac app: they open in your browser, our own pages open in the app.
+
+**Download:** [`v1.1.12-build31`](https://github.com/serebano/busymate-ai-desktop/releases/tag/v1.1.12-build31)
+
 ## 1.1.11 (build 30) — 2026-12-24
 
 - After an update the app comes back in front of your other windows, with your page ready. Links and menu items now also work from the "no page at this address" screen.
