@@ -78,7 +78,7 @@ verified before it's applied, so an update is exactly as trusted as the original
 - **Docs:** [busymate.ai/docs](https://busymate.ai/docs?utm_source=github&utm_medium=readme&utm_campaign=busymate-ai-desktop)
 - **Privacy Policy:** [busymate.ai/privacy](https://busymate.ai/privacy?utm_source=github&utm_medium=readme&utm_campaign=busymate-ai-desktop)
 - **Terms of Service:** [busymate.ai/terms](https://busymate.ai/terms?utm_source=github&utm_medium=readme&utm_campaign=busymate-ai-desktop)
-- **License:** proprietary, see [EULA.md](EULA.md)
+- **License:** the files in this repository are under the [MIT license](LICENSE). The app itself, including the downloads on the Releases page, is proprietary: see [EULA.md](EULA.md)
 
 ## Support
 
